@@ -1,0 +1,68 @@
+{
+  "name": "Alex Rivera",
+  "contact": {
+    "email": "alex.rivera@example.com",
+    "phone": "+31600000000",
+    "location": "Amsterdam, Netherlands",
+    "linkedin": "https://github.com/alexrivera-example"
+  },
+  "summary": "Software Engineer with more than four years of experience building web applications, APIs, and data pipelines. Comfortable working across the stack, from database design to frontend interfaces, with a focus on writing maintainable code and clear documentation. Enjoys collaborating with cross-functional teams to turn ambiguous requirements into working software.",
+  "expertise": [
+    "Software Development",
+    "API Design",
+    "Database Design",
+    "Data Pipelines",
+    "Cloud Infrastructure",
+    "Web Development",
+    "Automated Testing",
+    "Version Control"
+  ],
+  "experience": [
+    {
+      "role": "Backend Developer",
+      "company": "Example Tech Co",
+      "location": "Amsterdam, Netherlands",
+      "dates": "03/2022 - Present",
+      "bullets": [
+        "Built and maintained REST APIs serving the company's core product using Python and Flask.",
+        "Designed a PostgreSQL schema and query layer supporting real-time reporting for internal teams.",
+        "Set up automated testing and CI pipelines that reduced regression bugs reaching production.",
+        "Migrated a legacy monolith module into a standalone service with its own deployment pipeline."
+      ]
+    },
+    {
+      "role": "Junior Software Engineer",
+      "company": "Sample Software Studio",
+      "location": "Remote",
+      "dates": "07/2020 - 02/2022",
+      "bullets": [
+        "Developed internal tools using Django to help the operations team manage recurring workflows.",
+        "Wrote and maintained unit and integration tests, raising test coverage across two core modules.",
+        "Collaborated with designers to implement responsive frontend components using React."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Example Project - Task Tracker",
+      "description": "Built a full-stack task tracking app with user authentication, real-time updates, and a REST API, deployed with Docker on a small VPS.",
+      "link": "https://github.com/alexrivera-example/task-tracker"
+    },
+    {
+      "name": "Sample Data Dashboard",
+      "description": "Created a dashboard for visualizing public dataset trends using Pandas and Plotly, with a scheduled job to refresh data daily.",
+      "link": "https://github.com/alexrivera-example/data-dashboard"
+    }
+  ],
+  "publications": [],
+  "education": [
+    "Bachelor's Degree in Computer Science, Example University"
+  ],
+  "technical_skills": {
+    "Languages": ["Python", "JavaScript", "SQL"],
+    "Frameworks": ["Flask", "Django", "React"],
+    "Tools": ["Git", "Docker", "PostgreSQL"],
+    "Cloud & Infra": ["AWS", "GitHub Actions"]
+  },
+  "languages": ["English", "Spanish"]
+}

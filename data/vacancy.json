@@ -1,0 +1,57 @@
+{
+  "job_title": "Backend Python Engineer",
+  "company": "Example Company B.V.",
+  "company_description": "Example Company builds logistics software used by mid-sized European shippers. The engineering team of about 25 people ships weekly and values clear documentation and automated testing.",
+  "location": "Amsterdam, Netherlands",
+  "work_model": "hybrid",
+  "employment_type": "full-time",
+  "seniority": "mid",
+  "contact_person": "",
+
+  "responsibilities": [
+    "Design, build and maintain REST APIs in Python",
+    "Model data and optimise queries in PostgreSQL",
+    "Own services end to end: development, testing, deployment, monitoring",
+    "Break down a legacy monolith into independent services",
+    "Work with product managers and frontend engineers on new features"
+  ],
+
+  "requirements": {
+    "must_have": [
+      "3+ years of professional backend development with Python",
+      "Experience designing and building REST APIs (Flask, Django or FastAPI)",
+      "Solid SQL and relational database design, preferably PostgreSQL",
+      "Hands-on experience with automated testing and CI/CD",
+      "Good command of English"
+    ],
+    "nice_to_have": [
+      "Experience with AWS",
+      "Experience with Docker and container-based deployments",
+      "Experience with microservices or monolith decomposition",
+      "Basic frontend knowledge (React)",
+      "Experience with Kubernetes or Terraform"
+    ]
+  },
+
+  "technical_stack": ["Python", "Flask", "PostgreSQL", "Docker", "AWS", "GitHub Actions"],
+  "min_years_experience": 3,
+  "education": "Degree in Computer Science or equivalent practical experience",
+  "languages": ["English", "Dutch is a plus"],
+  "soft_skills": ["Clear written communication", "Ownership", "Collaboration with non-technical colleagues"],
+  "benefits": ["Hybrid work (2 days in office)", "Learning budget", "Pension plan"],
+
+  "application_notes": {
+    "letter_language": "English",
+    "tone": "professional but warm",
+    "max_words": 350,
+    "must_mention": ["Availability / notice period"]
+  },
+
+  "evaluation_criteria": {
+    "must_have_match": 40,
+    "nice_to_have_match": 15,
+    "relevance_of_experience": 20,
+    "communication_quality": 15,
+    "motivation_and_culture_fit": 10
+  }
+}

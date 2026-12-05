@@ -1,0 +1,48 @@
+{
+  "_instructions": "Copy this file, fill in every field you can, delete what does not apply. Keys starting with '_' are ignored by the agents. You may add your own fields; they are passed to the agents as-is.",
+
+  "job_title": "e.g. Backend Python Engineer",
+  "company": "Company name",
+  "company_description": "2-3 sentences: what the company does, its product, size/stage.",
+  "location": "City, Country",
+  "work_model": "onsite | hybrid | remote",
+  "employment_type": "full-time | part-time | contract",
+  "seniority": "junior | mid | senior | lead",
+  "contact_person": "Hiring manager name, or leave empty",
+
+  "responsibilities": [
+    "What the person will do day to day (3-8 items)"
+  ],
+
+  "requirements": {
+    "must_have": [
+      "Hard requirements. Missing one is a serious gap."
+    ],
+    "nice_to_have": [
+      "Bonus qualifications."
+    ]
+  },
+
+  "technical_stack": ["Technologies used by the team"],
+  "min_years_experience": 0,
+  "education": "Required or preferred education, or empty",
+  "languages": ["Required spoken/written languages"],
+  "soft_skills": ["e.g. communication, ownership, mentoring"],
+  "benefits": ["Optional: salary range, perks, relocation support"],
+
+  "application_notes": {
+    "letter_language": "English",
+    "tone": "professional but warm",
+    "max_words": 350,
+    "must_mention": ["Anything the posting asks applicants to address, e.g. notice period, salary expectation, visa status"]
+  },
+
+  "evaluation_criteria": {
+    "_note": "Optional weights used by the HR agent (should add up to 100).",
+    "must_have_match": 40,
+    "nice_to_have_match": 15,
+    "relevance_of_experience": 20,
+    "communication_quality": 15,
+    "motivation_and_culture_fit": 10
+  }
+}
